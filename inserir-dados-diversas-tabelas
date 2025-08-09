@@ -1,0 +1,7 @@
+```USE sakila;
+
+INSERT INTO country (country, last_update)
+VALUES ('Brasil2', '2025-09-08 12:30:05');
+
+INSERT INTO city (city, country_id, last_update)
+VALUES ('SãoPaulo2', LAST_INSERT_ID(), '2025-09-08 12:32:05');
